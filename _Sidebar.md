@@ -4,6 +4,6 @@
 
 * [Groupe](https://github.com/BilelBouquoyoue/Mads-op/wiki/Groupe)
 
-* [Diagramme](https://github.com/darrylbilongo/C-LAB2020/wiki/Bonus-compl%C3%A9mentaires)
+* [Diagramme](https://github.com/BilelBouquoyoue/Mads-op/wiki/Diagramme)
 
 * [Conclusions Personnelles](https://github.com/darrylbilongo/C-LAB2020/wiki/Conclusions-Personnelles)
