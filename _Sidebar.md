@@ -6,4 +6,4 @@
 
 * [Diagramme](https://github.com/BilelBouquoyoue/Mads-op/wiki/Diagramme)
 
-* [Conclusions Personnelles](https://github.com/BilelBouquoyoue/Mads-op/wiki/Conclusions-Personnelles)
+* [Conclusions](https://github.com/BilelBouquoyoue/Mads-op/wiki/Conclusions-Personnelles)
