@@ -50,8 +50,8 @@ l’utilisateur.
 visuel (daltonisme, myopie, …) de pouvoir jouer dans les meilleures conditions
 
 ## Intervenants
-Azzouz Souhaïb : Développeur/Designer.
-Bouquoyoue Bilel : Développeur/Stratège en contenus/Chef de Projet/Client.
+* Azzouz Souhaïb : Développeur/Designer.
+* Bouquoyoue Bilel : Développeur/Stratège en contenus/Chef de Projet/Client.
 
 ## Cibles/Utilisateurs
 Ce projet a été pensé pour donner suite au boulot de Bilel ( Professeur de math pour des élèves
