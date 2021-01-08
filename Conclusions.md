@@ -46,3 +46,8 @@ Le cours a de très bon atouts:
 * la liberté de l'élève d'évoluer à sa vitesse
 
 ## Bouquoyoue Bilel
+Ce projet a été pour moi un bon moyen de comprendre les bases de Python. C'est un langage vraiment intéressant. Énormément d'informations liées à ce langage sont disponibles sur internet, cela facilite énormément son apprentissage. 
+
+De plus, concernant l'organisation du travail avec mon camarade Souhaib, nous avons l'avantage de très bien se connaitre, ce qui nous permet de se dire directement ce qu'il faut dire sans passer par 4 chemins. Cela nous permet de gagner du temps et de plus, cela permet de développer une cohésion et ambiance de travail saine. De nombreux appels discord ou téléphone pour pouvoir parler du projet (desfois même des appels qui n'étaient pas pour cela à la base), des sessions de travail où l'un va chez l'autre, etc...
+
+Pour terminer, je dirai que le seul point que j'aurai plus voulu développer, est l'interface graphique. Mais c'est bien évidemment une piste d'amélioration possible.
